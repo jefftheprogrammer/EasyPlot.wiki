@@ -8,7 +8,7 @@ This program will only import files with the file extension: `.xlsx `. This is a
 ### How to import the file
 You use the `get_data` method from the `DataFromFile` class to get the data which is held in a multidimetional dictionary organised by variable marker and type. (e.g `data['y']['ERROR']` would return the error bar values for the y variable).
 
-When you run the program, it will ask you to input the filename (without the file extension). If you do no follow the rules and structure below then the program will crash so be warned.
+When you run the program, it will ask you to input the filename (without the file extension). If you do not follow the rules and structure below then the program will crash so be warned.
 
 ## Rules and Structure that the excel file must follow
 ### Rules
